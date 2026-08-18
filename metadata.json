@@ -1,0 +1,6 @@
+{
+  "name": "Purchase",
+  "description": "An e-commerce marketplace platform with a soft purple theme featuring an Amazon & Flipkart style shopping experience, searchable/filterable admin product management, multi-option test checkout, and comprehensive product catalog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
